@@ -1,0 +1,172 @@
+.employer-success-layout {
+  min-height: 100vh;
+  background: #f7f7f7;
+  color: #171717;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.employer-success-header {
+  height: 78px;
+  padding: 0 32px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.employer-success-logo {
+  color: #f47d25;
+  font-size: 27px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.employer-success-header > span {
+  margin-left: auto;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.employer-success-page {
+  min-height: 560px;
+  display: grid;
+  grid-template-columns: 31.5% 59%;
+  justify-content: space-between;
+  padding: 70px 9.5% 42px;
+  box-sizing: border-box;
+  background: #f7f7f7;
+}
+
+.employer-success-intro {
+  min-height: 530px;
+  padding: 34px 31px;
+  box-sizing: border-box;
+  background: #edf4fa;
+}
+
+.employer-success-intro h1 {
+  margin: 0 0 34px;
+  font-size: 28px;
+  line-height: 1.2;
+}
+
+.employer-success-intro > p {
+  max-width: 300px;
+  margin: 0;
+  color: #555;
+  font-size: 16px;
+  line-height: 1.45;
+}
+
+.employer-success-steps {
+  margin: 34px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 30px;
+}
+
+.employer-success-steps li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #333;
+  font-size: 14px;
+}
+
+.employer-success-steps li span {
+  width: 34px;
+  height: 34px;
+  border: 1px solid #d7d7d7;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #fff;
+  font-weight: 700;
+}
+
+.employer-success-steps li.complete span {
+  border-color: #dcefe5;
+  background: #edf8f1;
+  color: #138a55;
+  font-size: 12px;
+}
+
+.employer-success-steps li.active span {
+  border-color: #f47d25;
+  background: #f47d25;
+}
+
+.employer-success-card {
+  min-height: 490px;
+  padding: 34px 31px 28px;
+  box-sizing: border-box;
+  border: 1px solid #d8d8d8;
+  border-radius: 8px;
+  background: #fff;
+  text-align: center;
+}
+
+.employer-success-step {
+  margin: 0 0 50px;
+  color: #b84a20;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.employer-success-icon {
+  width: 72px;
+  height: 72px;
+  margin: 0 auto;
+  border-radius: 50%;
+  background: #e8e8e8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.employer-success-icon svg {
+  width: 42px;
+  height: 42px;
+  fill: none;
+  stroke: #138a55;
+  stroke-width: 4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.employer-success-card h2 {
+  margin: 24px 0 0;
+  font-size: 34px;
+  line-height: 1.1;
+}
+
+.employer-success-message {
+  margin: 18px 0 0;
+  color: #555;
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+.employer-success-card button {
+  width: 100%;
+  height: 47px;
+  margin-top: 50px;
+  border: 0;
+  border-radius: 5px;
+  background: #f47d25;
+  color: #333;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .employer-success-page {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 35px 6%;
+  }
+}

@@ -1,0 +1,183 @@
+.employer-login-layout {
+  min-height: 100vh;
+  background: #f7f7f7;
+  color: #171717;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.employer-login-header {
+  height: 78px;
+  padding: 0 32px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.employer-login-logo {
+  color: #f47d25;
+  font-size: 27px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.employer-login-header > span {
+  margin-left: auto;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.employer-login-page {
+  display: grid;
+  grid-template-columns: 31.5% 59%;
+  justify-content: space-between;
+  padding: 70px 9.5% 42px;
+  box-sizing: border-box;
+  background: #f7f7f7;
+}
+
+.employer-login-intro {
+  min-height: 530px;
+  padding: 34px 31px;
+  box-sizing: border-box;
+  background: #edf4fa;
+}
+
+.employer-login-intro h1 {
+  margin: 0 0 34px;
+  font-size: 28px;
+  line-height: 1.2;
+}
+
+.employer-login-intro > p {
+  max-width: 300px;
+  margin: 0;
+  color: #555;
+  font-size: 16px;
+  line-height: 1.45;
+}
+
+.employer-login-steps {
+  margin: 34px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 30px;
+}
+
+.employer-login-steps li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 14px;
+}
+
+.employer-login-steps li span {
+  width: 34px;
+  height: 34px;
+  border: 1px solid #d7d7d7;
+  border-radius: 50%;
+  background: #fff;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+}
+
+.employer-login-card {
+  min-height: 450px;
+  padding: 34px 31px 28px;
+  box-sizing: border-box;
+  border: 1px solid #d8d8d8;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.employer-login-eyebrow {
+  margin: 0 0 10px;
+  color: #b84a20;
+  font-size: 12px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.employer-login-card h2 {
+  margin: 0;
+  font-size: 34px;
+  line-height: 1.1;
+  text-align: center;
+}
+
+.employer-login-subtitle {
+  margin: 12px 0 28px;
+  color: #555;
+  font-size: 15px;
+  text-align: center;
+}
+
+.employer-login-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.employer-login-card label {
+  margin: 0 0 7px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.employer-login-card input {
+  height: 45px;
+  box-sizing: border-box;
+  margin-bottom: 20px;
+  padding: 0 12px;
+  border: 1px solid #d1d1d1;
+  border-radius: 6px;
+  background: #fff;
+  color: #333;
+  font-family: inherit;
+  font-size: 15px;
+  outline: none;
+}
+
+.employer-login-forgot {
+  width: fit-content;
+  margin: -3px 0 18px;
+  color: #923a32;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.employer-login-card form button {
+  height: 47px;
+  border: 0;
+  border-radius: 5px;
+  background: #f47d25;
+  color: #333;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.employer-login-create {
+  margin: 18px 0 0;
+  color: #923a32;
+  font-size: 14px;
+  font-weight: 700;
+  text-align: left;
+}
+
+.employer-login-create a {
+  color: inherit;
+  text-decoration: none;
+}
+
+@media (max-width: 900px) {
+  .employer-login-page {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 35px 6%;
+  }
+}

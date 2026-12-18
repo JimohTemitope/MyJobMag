@@ -1,0 +1,170 @@
+.public-header {
+  width: 100%;
+  height: 80px;
+  padding: 0 23px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  background: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.header-logo {
+  flex: 0 0 auto;
+  color: #f47721;
+  text-decoration: none;
+}
+
+.header-logo h2 {
+  margin: 0;
+  font-size: 27px;
+  line-height: 1;
+  letter-spacing: -1px;
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  margin-left: 124px;
+}
+
+.header-nav a {
+  color: #1f1f1f;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.header-nav a:hover,
+.header-nav a:focus-visible {
+  color: #a34a0c;
+}
+
+.header-buttons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: auto;
+}
+
+.header-buttons a,
+.header-buttons button {
+  height: 44px;
+  padding: 0 18px;
+  box-sizing: border-box;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  border: 0;
+  border-radius: 5px;
+  color: #222;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  text-transform: uppercase;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.header-buttons .signup-btn,
+.header-buttons .login-btn {
+  background: #f47721;
+}
+
+.header-buttons .employer-btn {
+  margin-left: 18px;
+  padding: 0 10px;
+  text-transform: uppercase;
+}
+
+.header-buttons .employer-blue {
+  background: #dceafd;
+}
+
+.header-buttons .employer-pink {
+  background: #f1bfd2;
+}
+
+.header-buttons a:hover,
+.header-buttons button:hover {
+  filter: brightness(0.96);
+}
+
+.header-nav a:focus-visible,
+.header-logo:focus-visible,
+.header-buttons a:focus-visible,
+.header-buttons button:focus-visible {
+  outline: 2px solid #a34a0c;
+  outline-offset: 3px;
+}
+
+@media (max-width: 1180px) {
+  .header-nav {
+    gap: 24px;
+    margin-left: 55px;
+  }
+
+  .header-buttons .employer-btn {
+    margin-left: 8px;
+  }
+}
+
+@media (max-width: 980px) {
+  .public-header {
+    height: auto;
+    min-height: 80px;
+    flex-wrap: wrap;
+    padding: 14px 23px;
+  }
+
+  .header-nav {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    gap: 28px;
+    margin: 16px 0 0;
+  }
+}
+
+@media (max-width: 620px) {
+  .public-header {
+    padding: 12px 16px;
+  }
+
+  .header-logo h2 {
+    font-size: 23px;
+  }
+
+  .header-buttons {
+    gap: 5px;
+  }
+
+  .header-buttons a,
+  .header-buttons button {
+    height: 38px;
+    padding: 0 9px;
+    font-size: 11px;
+  }
+
+  .header-buttons .employer-btn {
+    display: none;
+  }
+
+  .header-nav {
+    justify-content: flex-start;
+    gap: 12px 20px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .header-nav::-webkit-scrollbar {
+    display: none;
+  }
+
+  .header-nav a {
+    font-size: 12px;
+  }
+}

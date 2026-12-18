@@ -1,0 +1,245 @@
+.employer-cac-layout {
+  min-height: 100vh;
+  background: #f7f7f7;
+  color: #171717;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.employer-cac-header {
+  height: 78px;
+  padding: 0 32px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.employer-cac-logo {
+  color: #f47d25;
+  font-size: 27px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.employer-cac-header > span {
+  margin-left: auto;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.employer-cac-page {
+  display: grid;
+  grid-template-columns: 31.5% 59%;
+  justify-content: space-between;
+  padding: 70px 9.5% 42px;
+  box-sizing: border-box;
+  background: #f7f7f7;
+}
+
+.employer-cac-intro {
+  min-height: 530px;
+  padding: 34px 31px;
+  box-sizing: border-box;
+  background: #edf4fa;
+}
+
+.employer-cac-intro h1 {
+  margin: 0 0 34px;
+  font-size: 28px;
+  line-height: 1.2;
+}
+
+.employer-cac-intro > p {
+  max-width: 300px;
+  margin: 0;
+  color: #555;
+  font-size: 16px;
+  line-height: 1.45;
+}
+
+.employer-cac-steps {
+  margin: 34px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 30px;
+}
+
+.employer-cac-steps li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #333;
+  font-size: 14px;
+}
+
+.employer-cac-steps li span {
+  width: 34px;
+  height: 34px;
+  border: 1px solid #d7d7d7;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #fff;
+  font-weight: 700;
+}
+
+.employer-cac-steps li.complete span {
+  border-color: #dcefe5;
+  background: #edf8f1;
+  color: #138a55;
+  font-size: 12px;
+}
+
+.employer-cac-steps li.active span {
+  border-color: #f47d25;
+  background: #f47d25;
+}
+
+.employer-cac-card {
+  padding: 34px 31px 28px;
+  box-sizing: border-box;
+  border: 1px solid #d8d8d8;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.employer-cac-step {
+  margin: 0 0 10px;
+  color: #b84a20;
+  font-size: 12px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.employer-cac-card h2 {
+  margin: 0;
+  font-size: 34px;
+  line-height: 1.1;
+  text-align: center;
+}
+
+.employer-cac-subtitle {
+  margin: 12px 0 18px;
+  color: #555;
+  font-size: 15px;
+  text-align: center;
+}
+
+.employer-cac-confirmed {
+  height: 50px;
+  margin-bottom: 24px;
+  padding: 0 12px;
+  box-sizing: border-box;
+  border: 1px solid #d7d7d7;
+  border-radius: 6px;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #138a55;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.employer-cac-confirmed span {
+  display: none;
+}
+
+.employer-cac-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.employer-cac-card form > label {
+  margin: 0 0 7px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.employer-cac-card input[type="text"],
+.employer-cac-card input:not([type]) ,
+.employer-cac-card > form > input {
+  height: 45px;
+  box-sizing: border-box;
+  padding: 0 12px;
+  border: 1px solid #d1d1d1;
+  border-radius: 6px;
+  background: #fff;
+  color: #333;
+  font-family: inherit;
+  font-size: 15px;
+  outline: none;
+}
+
+.employer-cac-help {
+  margin: 8px 0 22px;
+  color: #666;
+  font-size: 12px;
+}
+
+.employer-cac-card form > input {
+  margin-bottom: 22px;
+}
+
+.employer-cac-file {
+  height: 58px;
+  padding: 6px;
+  box-sizing: border-box;
+  border: 1px solid #d1d1d1;
+  border-radius: 6px;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  color: #777;
+  font-size: 14px;
+}
+
+.employer-cac-file > span {
+  padding-left: 8px;
+  flex: 1;
+}
+
+.employer-cac-file > label {
+  height: 44px;
+  padding: 0 18px;
+  border-radius: 5px;
+  background: #777;
+  color: #fff;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.employer-cac-file input {
+  display: none;
+}
+
+.employer-cac-card form button {
+  height: 47px;
+  margin-top: 18px;
+  border: 0;
+  border-radius: 5px;
+  background: #f47d25;
+  color: #333;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.employer-cac-note {
+  margin: 18px 0 0;
+  color: #555;
+  font-size: 13px;
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  .employer-cac-page {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 35px 6%;
+  }
+}

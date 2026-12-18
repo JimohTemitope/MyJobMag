@@ -1,0 +1,167 @@
+.good-to-know {
+  width: 100%;
+  min-height: 60vh;
+  display: flex;
+  flex-direction: column;
+  color: #171717;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.good-to-know-faq {
+  min-height: 43vh;
+  padding: 6.5vh 6.75%;
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: 31% 1fr;
+  gap: 5.2%;
+  background-color: #abc5da;
+}
+
+.good-to-know-intro {
+  padding-top: 0.3vh;
+}
+
+.good-to-know-intro > span {
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.good-to-know-intro h2 {
+  margin-top: 1.5vh;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.good-to-know-intro p {
+  margin-top: 1.5vh;
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.good-to-know-list {
+  width: 100%;
+}
+
+.good-to-know-item {
+  border-top: 1px solid rgb(255 255 255 / 55%);
+}
+
+.good-to-know-item:last-child {
+  border-bottom: 1px solid rgb(255 255 255 / 55%);
+}
+
+.good-to-know-question {
+  width: 100%;
+  min-height: 7vh;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #171717;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2%;
+  text-align: left;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.good-to-know-question:focus-visible,
+.good-to-know-create-account:focus-visible {
+  outline: 2px solid #171717;
+  outline-offset: 4px;
+}
+
+.good-to-know-toggle {
+  flex: 0 0 auto;
+  font-size: 25px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.good-to-know-answer {
+  margin-top: -0.5vh;
+  padding: 0 5% 2.5vh 0;
+  color: #5f5f5f;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.good-to-know-cta {
+  flex: 1;
+  min-height: 20vh;
+  padding: 0 6.75%;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4%;
+  background-color: #171717;
+  color: #fff;
+}
+
+.good-to-know-cta h2 {
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.good-to-know-cta p {
+  margin-top: 1.3vh;
+  color: #c9c9c9;
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.good-to-know-create-account {
+  width: 12%;
+  height: 6vh;
+  min-height: 5vh;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  border: 0;
+  border-radius: 6px;
+  background-color: #ff812e;
+  color: #171717;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+@media (max-width: 760px) {
+  .good-to-know {
+    min-height: 100vh;
+  }
+
+  .good-to-know-faq {
+    min-height: 58vh;
+    padding: 6vh 6%;
+    grid-template-columns: 1fr;
+    gap: 4vh;
+  }
+
+  .good-to-know-cta {
+    min-height: 42vh;
+    padding: 6vh;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+  }
+
+  .good-to-know-cta h2 {
+    font-size: 26px;
+  }
+
+  .good-to-know-create-account {
+    width: 55%;
+    height: 6vh;
+  }
+}

@@ -1,0 +1,214 @@
+.account-registration-layout {
+  min-height: 100vh;
+  background: #f2f3f4;
+  color: #292929;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.account-registration-page {
+  padding: 96px 0 72px;
+  box-sizing: border-box;
+  background: #f2f3f4;
+}
+
+.account-registration-content {
+  width: 87%;
+  max-width: 1190px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 32% 62.5%;
+  justify-content: space-between;
+  align-items: start;
+}
+
+.account-registration-sidebar {
+  min-height: 820px;
+  padding: 50px 38px 42px;
+  box-sizing: border-box;
+  border: 1px solid #e3e8ed;
+  border-radius: 8px 8px 0 0;
+  background: #edf4fa;
+}
+
+.account-registration-sidebar h1 {
+  margin: 0;
+  font-size: 30px;
+  line-height: 1.35;
+}
+
+.account-benefits {
+  display: grid;
+  gap: 48px;
+  margin-top: 50px;
+}
+
+.account-benefits h2 {
+  margin: 0;
+  font-size: 22px;
+  line-height: 1.25;
+}
+
+.account-sidebar-description {
+  margin: 52px 0 0;
+  font-size: 17px;
+  line-height: 1.35;
+}
+
+.account-sidebar-employer {
+  margin-top: 58px;
+}
+
+.account-sidebar-employer p {
+  margin: 0 0 10px;
+  font-size: 17px;
+}
+
+.account-sidebar-employer a {
+  color: #b64b20;
+  font-size: 17px;
+  text-decoration: none;
+}
+
+.account-registration-form-card {
+  min-height: 820px;
+  padding: 34px 36px 24px;
+  box-sizing: border-box;
+  border: 1px solid #d5d7d9;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.account-registration-form-card h2 {
+  margin: 0;
+  color: #d77a38;
+  font-size: 34px;
+  text-align: center;
+}
+
+.account-registration-subtitle {
+  margin: 12px 0 28px;
+  font-size: 17px;
+  text-align: center;
+}
+
+.account-registration-form-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.account-registration-form-card label {
+  margin: 0 0 8px;
+  color: #aa4d1e;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.account-registration-form-card input {
+  height: 43px;
+  margin-bottom: 22px;
+  padding: 0 14px;
+  border: 1px solid #d9d9d9;
+  border-radius: 6px;
+  background: #fff;
+  color: #333;
+  font-family: inherit;
+  font-size: 15px;
+  outline: none;
+}
+
+.account-registration-form-card input:focus {
+  border-color: #ff812e;
+}
+
+.account-create-button {
+  height: 45px;
+  margin-top: 4px;
+  border: 0;
+  border-radius: 6px;
+  background: #ff812e;
+  color: #222;
+  font-family: inherit;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.account-social-divider {
+  margin: 25px 0 18px;
+  color: #777;
+  font-size: 15px;
+  text-align: center;
+}
+
+.account-social-options {
+  display: grid;
+  grid-template-columns: 1fr 30px 1fr;
+  align-items: center;
+  gap: 18px;
+}
+
+.account-social-options button {
+  height: 50px;
+  border: 1px solid #d3d3d3;
+  border-radius: 5px;
+  background: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  color: #333;
+  font-family: inherit;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.account-social-options button svg {
+  font-size: 24px;
+}
+
+.account-social-options .account-google-icon {
+  width: 24px;
+  height: 24px;
+  flex: 0 0 24px;
+}
+
+.account-social-options button:last-child svg {
+  color: #0a66c2;
+}
+
+.account-social-options > span {
+  color: #777;
+  font-size: 12px;
+  text-align: center;
+}
+
+.account-sign-in {
+  margin: 28px 0 0;
+  color: #b64b20;
+  font-size: 14px;
+  text-align: center;
+}
+
+.account-sign-in a {
+  color: #b64b20;
+  text-decoration: none;
+}
+
+@media (max-width: 900px) {
+  .account-registration-page {
+    padding: 48px 0 56px;
+  }
+
+  .account-registration-content {
+    width: 92%;
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .account-registration-sidebar {
+    min-height: 0;
+  }
+
+  .account-registration-form-card {
+    min-height: 0;
+  }
+}
